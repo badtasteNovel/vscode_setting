@@ -1,12 +1,12 @@
+// Place your key bindings in this file to override the defaults
 [
     {
-        "key": "ctrl+l",
-        "command": "workbench.action.tasks.runTask",
-        "args": "Remove Extra Blank Lines"
+        "key": "ctrl+oem_3",
+        "command": "toggle.diff.renderSideBySide"
     },
     {
-        "key": "ctrl+*",
+        "key": "ctrl+NumPad_Multiply",
         "command": "workbench.action.tasks.runTask",
-        "args": "test-user-task"
+        "args": "Remove Extra Blank Lines",
     }
 ]

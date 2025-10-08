@@ -4,12 +4,17 @@
         {
             "label": "Remove Extra Blank Lines",
             "type": "shell",
-            "command": "sed -i 's/\\n\\{3,\\}/\\n\\n/g' ${file}",
+            "command": "powershell",
+            "args": [
+                "-File",
+                "C:\\Users\\<user>\\AppData\\Roaming\\Code\\User\\remove_blank_lines.ps1",
+                "${file}"
+            ],
             "problemMatcher": [],
             "presentation": {
-                "echo": true, // 是否在终端显示执行的命令
-                "reveal": "always", // 何时显示终端面板
-                "focus": false // 是否聚焦到终端
+                "echo": true,
+                "reveal": "always",
+                "focus": false
             }
         },
         {
