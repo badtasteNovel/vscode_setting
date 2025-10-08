@@ -1,4 +1,5 @@
-# .vscode(`C:\Users\<user>\.vscode`)中設定
+# .vscode setting
+`C:\Users\<user>\.vscode`
 # keybindings
 `C:\Users\<user>\.vscode\keybindings.json`
 # tasks
