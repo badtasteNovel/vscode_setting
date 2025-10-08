@@ -1,0 +1,12 @@
+[
+    {
+        "key": "ctrl+l",
+        "command": "workbench.action.tasks.runTask",
+        "args": "Remove Extra Blank Lines"
+    },
+    {
+        "key": "ctrl+*",
+        "command": "workbench.action.tasks.runTask",
+        "args": "test-user-task"
+    }
+]
