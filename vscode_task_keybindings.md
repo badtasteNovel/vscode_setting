@@ -1,8 +1,7 @@
-# .vscode setting
-`C:\Users\<user>\.vscode`
+
 # keybindings
-`C:\Users\<user>\.vscode\keybindings.json`
+`%APPDATA%\Code\User`
 # tasks
-`C:\Users\<user>\.vscode\tasks.json`
+``%APPDATA%\Code\User``
 # debug模式
 <kbd>F1</kbd>+`Developer: Toggle Keyboard Shortcuts Troubleshooting`
