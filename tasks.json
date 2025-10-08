@@ -1,21 +1,24 @@
 {
     "version": "2.0.0",
-    "tasks": [
-        {
-            "label": "Remove Extra Blank Lines",
-            "type": "shell",
-            "command": "powershell",
-            "args": [
-                "-File",
-                "C:\\Users\\<user>\\AppData\\Roaming\\Code\\User\\remove_blank_lines.ps1",
-                "${file}"
-            ],
-            "problemMatcher": [],
-            "presentation": {
-                "echo": true,
-                "reveal": "always",
-                "focus": false
-            }
+        "tasks": [
+                {
+        "label": "Remove Extra Blank Lines",
+        "type": "process",
+        "command": "node",
+        "args": [
+            "C:\\Users\\<user>\\AppData\\Roaming\\Code\\User\\scripts\\remove_blank_lines.js",
+            "${file}"
+        ],
+        "problemMatcher": [],
+        "presentation": {
+            "echo": true,
+            "reveal": "always",
+            "focus": false,
+            "panel": "shared",
+            "showReuseMessage": true,
+            "clear": false,
+            "close": true
+        }
         },
         {
             "label": "test-user-task",
@@ -30,6 +33,47 @@
                 "reveal": "always", // 何时显示终端面板
                 "focus": false // 是否聚焦到终端
             }
+        },
+       {
+        "label": "Git Branch Diff",
+        "type": "process",
+        "command": "node",
+        "args": [
+            "C:\\Users\\<user>\\AppData\\Roaming\\Code\\User\\scripts\\git-branch-diff.js",
+            "${input:filePath}",
+            "${input:sourceBranch}",
+            "${input:targetBranch}"
+        ],
+        "group": "build",
+        "presentation": {
+            "echo": true,
+            "reveal": "always",
+            "focus": false,
+            "panel": "shared",
+            "showReuseMessage": true,
+            "clear": false,
+            "close": true // 是否在結束任務後關閉terminal
+        },
+        "problemMatcher": []
+        }
+    ],
+    "inputs": [
+        {
+        "id": "sourceBranch",
+        "type": "promptString",
+        "description": "來源分支 (例如: feature/ryan):",
+        "default": "feature/ryan"
+        },
+        {
+        "id": "targetBranch", 
+        "type": "promptString",
+        "description": "目標分支 (例如: main):",
+        "default": "main"
+        },
+        {
+        "id": "filePath",
+        "type": "promptString",
+        "description": "文件路徑 "
         }
     ]
 }

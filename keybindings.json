@@ -5,6 +5,10 @@
         "command": "toggle.diff.renderSideBySide"
     },
     {
+        "key": "numpad_subtract",
+        "command": "php-cs-fixer.fix"
+    },
+    {
         "key": "ctrl+NumPad_Multiply",
         "command": "workbench.action.tasks.runTask",
         "args": "Remove Extra Blank Lines",
